@@ -1,0 +1,7 @@
+[project]
+name = "dimensional-tolerance-workbench"
+description = "Manufacturing inspection datum and tolerance chains"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
